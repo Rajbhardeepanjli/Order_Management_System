@@ -1,0 +1,13 @@
+# Node modules
+**/node_modules
+**/.next
+**/dist
+
+# Env files
+**/.env
+
+# Logs
+*.log
+
+# Uploaded files
+server/uploads/
